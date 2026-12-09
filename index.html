@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elene</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Noto+Sans+Georgian:wght@400;500&family=Noto+Serif+Georgian:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Elene</div>
+
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-controls">
+      <input type="text" id="search-input" placeholder="პროდუქტის ძებნა...">
+      <button id="dark-mode-btn" class="btn">Dark Mode</button>
+    </div>
+  </header>
+
+  <button id="fixed-cart-btn" class="fixed-cart-btn">
+    კალათა (<span id="cart-count">0</span>)
+  </button>
+
+  <main id="home" class="hero">
+    <div class="hero-text">
+      <h1>აღმოაჩინე შენი სტილი</h1>
+      <p>უმაღლესი ხარისხის ელექტრონიკა, ტანსაცმელი და ფეხსაცმელი საუკეთესო ფასად.</p>
+      <a href="#products" class="hero-cta">პროდუქტების ნახვა</a>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="arch arch-line"></div>
+      <div class="arch arch-fill"></div>
+      <img src="./PROJECT LOGO.jpg" alt="Elene Logo" class="hero-logo">
+    </div>
+  </main>
+
+  <section id="products" class="products-section">
+    <div class="section-top">
+      <h2>პროდუქტები</h2>
+      <div class="sort-controls">
+        <button id="sort-asc" class="btn">ფასი: ზრდადობით</button>
+        <button id="sort-desc" class="btn">ფასი: კლებადობით</button>
+      </div>
+    </div>
+
+    <div class="category-filters">
+      <button class="filter-btn active" data-category="All">All</button>
+      <button class="filter-btn" data-category="Electronics">Electronics</button>
+      <button class="filter-btn" data-category="Clothes">Clothes</button>
+      <button class="filter-btn" data-category="Shoes">Shoes</button>
+    </div>
+
+    <div id="products-grid" class="products-grid"></div>
+  </section>
+
+  <section class="wishlist-section">
+    <h2>სურვილების სია (Wishlist)</h2>
+    <div id="wishlist-container" class="wishlist-container">
+      <p class="empty-msg">სურვილების სია ცარიელია.</p>
+    </div>
+  </section>
+
+  <section id="cart-section" class="cart-section">
+    <h2>საყიდლების კალათა</h2>
+    <div id="cart-items" class="cart-items"></div>
+
+    <div class="cart-summary">
+      <label class="discount-label">
+        <input type="checkbox" id="discount-checkbox"> 10%-იანი ფასდაკლების გამოყენება
+      </label>
+      <p class="total-price">ჯამური ფასი: <span id="total-price">0</span> ₾</p>
+
+      <div class="cart-actions">
+        <button id="clear-cart-btn" class="btn btn-danger">Clear Cart</button>
+        <button id="checkout-btn" class="btn btn-primary">Checkout</button>
+      </div>
+      <p id="checkout-message" class="checkout-message"></p>
+    </div>
+  </section>
+
+  <section id="about" class="about-section">
+    <h2>ჩვენ შესახებ</h2>
+    <p>ჩვენი ონლაინ მაღაზია გთავაზობთ თანამედროვე და სანდო პროდუქციას სწრაფი მიწოდებით.</p>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">Elene</div>
+      <div class="footer-info">
+        <p>საკონტაქტო ინფორმაცია: info@estore.ge | ტელ: +995 555 00 00 00</p>
+        <p>&copy; 2026 elene. ყველა უფლება დაცულია.</p>
+      </div>
+    </div>
+  </footer>
+    <script src="index.js"></script>
+</body>
+</html>
